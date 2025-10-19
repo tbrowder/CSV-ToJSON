@@ -1,0 +1,30 @@
+=begin pod
+
+=head1 NAME
+
+B<CSV-ToJSON> - Given a CSV table with a header row, converts the table to a JSON string
+
+
+=head1 SYNOPSIS
+
+=begin code :lang<raku>
+
+use CSV-ToJSON;
+
+=end code
+
+=head1 DESCRIPTION
+
+B<CSV-ToJSON> is ...
+
+=head1 AUTHOR
+
+Tom Browder <tbrowder@acm.org>
+
+=head1 COPYRIGHT AND LICENSE
+
+© 2025 Tom Browder
+
+This library is free software; you may redistribute it or modify it under the Artistic License 2.0.
+
+=end pod

@@ -1,0 +1,25 @@
+{
+  "auth": "zef:tbrowder",
+  "authors": [
+    "Tom Browder"
+  ],
+  "build-depends": [
+  ],
+  "depends": [
+  ],
+  "description": "Given a CSV table with a header row, converts the table to a JSON string\n",
+  "license": "Artistic-2.0",
+  "name": "CSV-ToJSON",
+  "perl": "6.d",
+  "provides": {
+    "CSV-ToJSON": "lib/CSV-ToJSON.rakumod"
+  },
+  "resources": [
+  ],
+  "source-url": "",
+  "tags": [
+  ],
+  "test-depends": [
+  ],
+  "version": "0.0.1"
+}
